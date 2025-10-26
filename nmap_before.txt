@@ -1,0 +1,10 @@
+# Nmap 7.95 scan initiated Sat Oct 25 23:37:26 2025 as: nmap -sV -p 80,443 -oN /home/vboxuser/nmap_before.txt 10.0.2.15
+Nmap scan report for Ubuntu1 (10.0.2.15)
+Host is up (0.00015s latency).
+
+PORT    STATE  SERVICE VERSION
+80/tcp  open   http    Apache httpd 2.4.63 ((Ubuntu))
+443/tcp closed https
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Oct 25 23:37:32 2025 -- 1 IP address (1 host up) scanned in 6.24 seconds

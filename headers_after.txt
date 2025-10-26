@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Date: Sun, 26 Oct 2025 01:12:11 GMT
+Server: Apache
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Content-Security-Policy: default-src 'self';
+Referrer-Policy: no-referrer
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+Last-Modified: Wed, 08 Oct 2025 01:12:42 GMT
+ETag: "9e-6409b61a98108"
+Accept-Ranges: bytes
+Content-Length: 158
+Vary: Accept-Encoding
+Content-Type: text/html
+

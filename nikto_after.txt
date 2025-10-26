@@ -1,0 +1,7 @@
+- Nikto v2.5.0/
++ Target Host: 10.0.2.15
++ Target Port: 80
++ GET /:X-Frame-Options header is deprecated and was replaced with the Content-Security-Policy HTTP header with the frame-ancestors directive instead. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Frame-Options: 
++ GET /: Server may leak inodes via ETags, header found with file /, inode: 9e, size: 6409b61a98108, mtime: gzip. See: CVE-2003-1418: 
++ GET /: Suggested security header missing: permissions-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy: 
++ OPTIONS OPTIONS: Allowed HTTP Methods: POST, OPTIONS, HEAD, GET .
